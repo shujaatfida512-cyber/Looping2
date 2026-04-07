@@ -12,7 +12,7 @@ int main()
    cin>>nilB;
    average=(nilB+nilM) / 2;
    
-   if (!(average>60)) 
+   if (!(average<60)) 
         status = "Passed";
     else
          status = "Failed";
