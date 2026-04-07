@@ -20,4 +20,16 @@ int main()
     cout<< "Passing Status=" << status << 
     "With a average grade=" << average <<endl;
 
+       string status;
+
+   if ((average > 60) && (nilM >= 70)) 
+        status = "Passed";
+    else
+        status = "Failed";
+
+    cout<< "Passing Status: " << status << endl
+        << "Average grade: " << average << endl;
+
+    return 0;
+
 }
